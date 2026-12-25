@@ -25,6 +25,7 @@
         "taiseiue@leica" = mkHome "aarch64-darwin" ./hosts/leica.nix;
         "taiseiue@cosmos" = mkHome "aarch64-darwin" ./hosts/cosmos.nix;
         "taiseiue@linux" = mkHome "x86_64-linux" ./platforms/linux.nix;
+        "taiseiue@playground" = mkHome "x86_64-linux" ./hosts/playground.nix;
         "taiseiue@local-darwin" = mkHome "aarch64-darwin" ./hosts/local.nix;
       };
     };
