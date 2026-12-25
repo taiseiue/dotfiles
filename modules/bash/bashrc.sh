@@ -26,4 +26,9 @@ if [ -f "$HOME/.local.bashrc" ]; then
   source "$HOME/.local.bashrc"
 fi
 
-echo -e Welcome to "\033[1;31m$(hostname)\033[0;39m", it\'s "\033[1;32m$(date "+%Y/%m/%d")\033[0;39m"
+# Only greet interactive shells: sshd also sources .bashrc for
+# non-interactive remote commands, and printing here would corrupt
+# protocols that speak over stdout (scp, rsync, rex dial-stdio).
+if [[ $- == *i* ]]; then
+  echo -e Welcome to "\033[1;31m$(hostname)\033[0;39m", it\'s "\033[1;32m$(date "+%Y/%m/%d")\033[0;39m"
+fi
