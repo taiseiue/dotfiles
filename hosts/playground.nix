@@ -5,6 +5,7 @@
     ../profiles/server-manage.nix
     ../profiles/cloud.nix
     ../profiles/media.nix
+    ../modules/mise.nix
 
     # Languages
     ../profiles/go.nix
