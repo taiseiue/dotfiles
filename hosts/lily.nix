@@ -9,7 +9,6 @@
     ../modules/fonts.nix
     ../modules/colima/colima.nix
     ../modules/wezterm/wezterm.nix
-    ../modules/vscode.nix
     ../modules/1password.nix
     ../modules/minicom.nix
     ../modules/mise.nix
@@ -21,7 +20,6 @@
     ../profiles/node.nix
     ../profiles/rust.nix
     ../profiles/python.nix
-    ../profiles/markdown.nix
     ../profiles/csharp.nix
     ../profiles/zig.nix
     ../profiles/java.nix
