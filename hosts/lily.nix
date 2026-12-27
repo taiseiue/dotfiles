@@ -22,7 +22,6 @@
     ../profiles/python.nix
     ../profiles/csharp.nix
     ../profiles/zig.nix
-    ../profiles/java.nix
   ];
 
   home.username = "taiseiue";
