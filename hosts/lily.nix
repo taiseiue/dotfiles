@@ -12,6 +12,7 @@
     ../modules/vscode.nix
     ../modules/1password.nix
     ../modules/minicom.nix
+    ../modules/mise.nix
 
     # Languages
     ../profiles/go.nix
