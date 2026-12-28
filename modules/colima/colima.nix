@@ -7,6 +7,8 @@
 {
   services.colima = {
     enable = true;
+    # ponytail: gfxstream (krunkit dep) fails to build on darwin; vmType=vz doesn't need krunkit. Drop when nixpkgs fixes it.
+    package = pkgs.colima.override { krunkit = pkgs.emptyDirectory; };
     profiles = {
       default = {
         settings = {
